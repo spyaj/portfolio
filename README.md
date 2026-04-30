@@ -33,6 +33,29 @@ Primary focus:
 - Tailwind CSS
 - ESLint
 
+## Environment Variables
+
+This project uses a small set of optional environment variables.
+Copy `.env.example` to `.env.local` and fill in any values you want to override:
+
+```bash
+cp .env.example .env.local
+```
+
+| Variable | Description | Default |
+|---|---|---|
+| `NEXT_PUBLIC_CONTACT_EMAIL` | E-mail address shown in the "Send an Email" button | `jaashish151@gmail.com` |
+
+### How env changes take effect
+
+> **No database migrations or extra management commands are ever needed.**
+> This project has no database.
+
+| Context | What to do |
+|---|---|
+| Development (`npm run dev`) | Stop the server, update `.env.local`, restart with `npm run dev` |
+| Production / Vercel | Update the variable in the Vercel dashboard, then redeploy |
+
 ## Run Locally
 
 1. Install dependencies
@@ -41,13 +64,20 @@ Primary focus:
 npm install
 ```
 
-2. Start development server
+2. (Optional) Configure env variables
+
+```bash
+cp .env.example .env.local
+# then edit .env.local as needed
+```
+
+3. Start development server
 
 ```bash
 npm run dev
 ```
 
-3. Open in browser
+4. Open in browser
 
 ```text
 http://localhost:3000

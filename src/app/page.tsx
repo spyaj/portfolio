@@ -289,7 +289,7 @@ export default function Home() {
 
             <div className="flex flex-col gap-3 w-full md:w-auto">
               <a
-                href="mailto:jaashish151@gmail.com"
+                href={`mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "jaashish151@gmail.com"}`}
                 className="px-6 py-3 bg-[var(--accent-2)] hover:bg-[#a63709] text-white font-semibold text-center transition-colors rounded-xl"
               >
                 Send an Email
