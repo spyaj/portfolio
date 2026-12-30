@@ -1,16 +1,36 @@
 import Image from "next/image";
 
 export default function Home() {
+  const currentYear = new Date().getFullYear();
+
   const navItems = [
     { label: "About", href: "#about" },
+    { label: "Experience", href: "#experience" },
     { label: "Skills", href: "#skills" },
     { label: "Projects", href: "#projects" },
     { label: "Certificates", href: "#certificates" },
-    { label: "Hobbies", href: "#hobbies" },
     { label: "Contact", href: "#contact" },
   ];
 
   const projects = [
+    {
+      title: "UNO",
+      desc: "A browser-based UNO card game built for quick, playful rounds.",
+      tools: ["Web Game", "JavaScript", "Interactive UI"],
+      link: "https://uno-five-xi.vercel.app/",
+    },
+    {
+      title: "Aurora Technology Acquisition Corp",
+      desc: "Corporate website work supporting a clear, professional digital presence.",
+      tools: ["Web Development", "Responsive Design"],
+      link: "https://www.auroraspac.com/",
+    },
+    {
+      title: "Subha Weddings",
+      desc: "Website coordination and client support for a wedding services business.",
+      tools: ["Web Support", "Client Coordination"],
+      link: "#contact",
+    },
     {
       title: "Unit Converter",
       desc: "Clean conversion tool for multiple length units with instant feedback.",
@@ -55,16 +75,39 @@ export default function Home() {
     },
   ];
 
+  const experience = [
+    {
+      role: "Customer Support Agent",
+      company: "Yango (Yandex)",
+      period: "May 2026 – November 2026",
+      summary: "Supported customers and partners through live chat, resolving service issues and mentoring new team members.",
+    },
+    {
+      role: "Web and Support Associate",
+      company: "Digital Yeti",
+      period: "2025 – 2026",
+      summary: "Helped maintain company and client websites, answered technical questions, and coordinated issue follow-up.",
+    },
+    {
+      role: "Freelance Web Developer",
+      company: "Remote",
+      period: "2022 – 2025",
+      summary: "Built and maintained client websites with React, JavaScript, HTML, and CSS, including post-launch support.",
+    },
+  ];
+
   const skills = [
-    "JavaScript (ES6+)",
-    "TypeScript",
-    "React / Next.js",
-    "Tailwind CSS",
-    "Node.js",
-    "HTML5 / CSS3",
+    "Customer Support & Client Relations",
+    "Issue Resolution & Escalation",
+    "Team Mentoring & Onboarding",
+    "Technical Troubleshooting",
+    "Python & Django",
+    "JavaScript / React",
+    "HTML & CSS",
     "Git & GitHub",
-    "Responsive Design",
-    "UI/UX Fundamentals",
+    "Linux & Windows",
+    "TCP/IP, DNS & DHCP",
+    "C / C++ Fundamentals",
   ];
 
   const certificates = [
@@ -76,23 +119,43 @@ export default function Home() {
     },
     {
       title: "Foundations of User Experience (UX) Design",
-      issuer: "Coursera",
+      issuer: "Google / Coursera",
       year: "2024",
       link: "https://www.coursera.org/account/accomplishments/verify/E6T3S8CYPY4V",
     },
+    {
+      title: "Backend Development with Python & Django",
+      issuer: "Simnyx · 2.5-month course",
+      year: "2026",
+      link: "/django-python-certificate.png",
+    },
   ];
 
-  const hobbies = ["Chess", "Tech & Development", "Cooking", "Music"];
   const orderedProjects = [...projects].reverse();
 
   const personLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Pramod Joshi",
-    url: "https://pramodjoshi.com.np",
-    image: "https://pramodjoshi.com.np/profile.webp",
-    sameAs: ["https://github.com/spyaj"],
-    knowsAbout: skills,
+    "@type": "ProfilePage",
+    name: "Pramod Joshi | Customer Experience, IT Support & Web Development",
+    url: "https://www.pramodjoshi.com.np/",
+    dateModified: "2026-12-30",
+    mainEntity: {
+      "@type": "Person",
+      name: "Pramod Joshi",
+      url: "https://www.pramodjoshi.com.np/",
+      image: "https://www.pramodjoshi.com.np/profile.webp",
+      sameAs: [
+        "https://github.com/spyaj",
+      ],
+      jobTitle: "Customer Support, IT Support and Web Developer",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Bharatpur",
+        addressCountry: "NP",
+      },
+      email: "jaashish151@gmail.com",
+      knowsAbout: skills,
+    },
   };
 
   return (
@@ -148,27 +211,26 @@ export default function Home() {
         {/* HERO SECTION */}
         <section id="top" className="flex flex-col md:flex-row items-center gap-10 lg:gap-20 reveal">
           <div className="flex-1 space-y-7 order-2 md:order-1 text-center md:text-left">
-            <p className="tracking-[0.2em] uppercase text-xs font-semibold text-foreground/60">Portfolio 2026</p>
+            <p className="tracking-[0.2em] uppercase text-xs font-semibold text-foreground/60">Portfolio {currentYear}</p>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-foreground leading-[1.05] font-mono">
               Hi, I&apos;m <br className="hidden md:block" />
               Pramod Joshi.
             </h1>
             <p className="text-lg md:text-xl text-foreground max-w-xl font-light leading-relaxed opacity-80 border-l-0 md:border-l-2 border-[var(--accent-2)] md:pl-4 mx-auto md:mx-0">
-              Computer engineering student and web developer building clean,
-              useful, and human-friendly digital products.
+              Customer-focused technology professional in Bharatpur, Nepal, combining customer support, IT troubleshooting, and hands-on web development.
             </p>
 
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-3">
               <a
-                href="/Pramod_Joshi_Resume_Updated.pdf"
-                download
-                className="px-7 py-3 bg-[var(--foreground)] text-[var(--background)] font-medium hover:opacity-90 transition-opacity rounded-xl"
+                href="/Pramod_Joshi_General_Resume.pdf"
+                download="Pramod_Joshi_General_Resume.pdf"
+                className="cta-button px-7 py-3 bg-[var(--foreground)] text-[var(--background)] font-medium hover:opacity-90 transition-opacity rounded-xl"
               >
                 Download Resume
               </a>
               <a
                 href="#contact"
-                className="px-7 py-3 border border-[var(--line)] text-foreground hover:bg-[var(--line)] transition-colors rounded-xl"
+                className="cta-button px-7 py-3 border border-[var(--line)] text-foreground hover:bg-[var(--line)] transition-colors rounded-xl"
               >
                 Get in touch
               </a>
@@ -193,10 +255,23 @@ export default function Home() {
           <div className="bg-[var(--surface)] backdrop-blur-md p-10 md:p-14 border border-[var(--line)] rounded-3xl">
             <h2 className="text-3xl font-bold mb-6 font-mono">About Me</h2>
             <p className="text-foreground/80 text-lg leading-relaxed max-w-3xl">
-              I enjoy turning ideas into practical, minimal web experiences.
-              My focus is frontend development with strong attention to visual clarity,
-              accessibility, and performance. I like simple interfaces that feel polished and alive.
+              I am a Computer Engineering graduate with experience supporting customers and partners, resolving app and service issues, and coordinating escalations. I have also worked in web support and freelance development, building and maintaining websites with React, JavaScript, HTML, and CSS. My technical toolkit includes Python and Django, Linux and Windows support, and networking fundamentals. I enjoy clear communication, practical problem-solving, and helping teams deliver reliable experiences.
             </p>
+          </div>
+        </section>
+
+        {/* WORK EXPERIENCE SECTION */}
+        <section id="experience" className="reveal" style={{ animationDelay: "180ms" }}>
+          <h2 className="text-3xl font-bold mb-10 font-mono">Work Experience</h2>
+          <div className="grid md:grid-cols-2 gap-5">
+            {experience.map((job) => (
+              <article key={`${job.company}-${job.role}`} className="experience-card bg-[var(--surface)] border border-[var(--line)] p-6 md:p-7 rounded-3xl">
+                <p className="text-sm font-semibold text-[var(--accent)] mb-2">{job.period}</p>
+                <h3 className="text-xl font-bold font-mono">{job.role}</h3>
+                <p className="font-medium text-foreground/75 mt-1">{job.company}</p>
+                <p className="text-foreground/70 leading-relaxed mt-4">{job.summary}</p>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -207,7 +282,7 @@ export default function Home() {
             {skills.map((skill, index) => (
               <div
                 key={index}
-                className="bg-transparent border border-[var(--line)] px-6 py-3 font-medium text-foreground/80 hover:bg-[var(--line)] transition-colors cursor-default rounded-full"
+                className="skill-pill bg-transparent border border-[var(--line)] px-6 py-3 font-medium text-foreground/80 hover:bg-[var(--line)] transition-colors cursor-default rounded-full"
               >
                 {skill}
               </div>
@@ -225,7 +300,7 @@ export default function Home() {
                 key={idx}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group block bg-[var(--surface)] border border-[var(--line)] p-8 hover:-translate-y-1 transition-transform duration-300 rounded-3xl"
+                className="project-card group block bg-[var(--surface)] border border-[var(--line)] p-8 rounded-3xl"
               >
                 <h3 className="text-2xl font-bold font-mono mb-3 group-hover:text-[var(--accent-2)] transition-colors">
                   {proj.title}
@@ -257,21 +332,14 @@ export default function Home() {
                     {cert.title}
                   </a>
                 </h3>
+                {cert.title.includes("Django") && (
+                  <a href={cert.link} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm font-semibold text-[var(--accent)] underline underline-offset-4">
+                    View certificate
+                  </a>
+                )}
                 <p className="text-foreground/70">
                   {cert.issuer} &bull; {cert.year}
                 </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* HOBBIES SECTION */}
-        <section id="hobbies" className="reveal" style={{ animationDelay: "600ms" }}>
-          <h2 className="text-3xl font-bold mb-8 font-mono">Hobbies</h2>
-          <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
-            {hobbies.map((hobby) => (
-              <div key={hobby} className="bg-[var(--surface)] border border-[var(--line)] px-5 py-6 text-center text-foreground/80 font-medium rounded-2xl">
-                {hobby}
               </div>
             ))}
           </div>
@@ -283,14 +351,14 @@ export default function Home() {
             <div className="md:col-span-2 space-y-3">
               <h2 className="text-4xl md:text-5xl font-bold font-mono">Contact</h2>
               <p className="text-[var(--background)]/80 text-lg max-w-2xl">
-                Open to internships, freelance projects, and collaborations. If you have a project idea, let&apos;s connect.
+                Open to customer support, IT support, operations, and web development opportunities. Based in Bharatpur, Nepal.
               </p>
             </div>
 
             <div className="flex flex-col gap-3 w-full md:w-auto">
               <a
                 href="mailto:jaashish151@gmail.com"
-                className="px-6 py-3 bg-[var(--accent-2)] hover:bg-[#a63709] text-white font-semibold text-center transition-colors rounded-xl"
+                className="cta-button px-6 py-3 bg-[var(--accent-2)] hover:bg-[#a63709] text-white font-semibold text-center transition-colors rounded-xl"
               >
                 Send an Email
               </a>
@@ -298,14 +366,14 @@ export default function Home() {
                 href="https://github.com/spyaj"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 border border-[var(--background)]/30 hover:bg-[var(--background)] hover:text-[var(--foreground)] font-semibold text-center transition-colors rounded-xl"
+                className="cta-button px-6 py-3 border border-[var(--background)]/30 hover:bg-[var(--background)] hover:text-[var(--foreground)] font-semibold text-center transition-colors rounded-xl"
               >
                 View GitHub
               </a>
               <a
-                href="/Pramod_Joshi_Resume_Updated.pdf"
-                download
-                className="px-6 py-3 border border-[var(--background)]/30 hover:bg-[var(--background)] hover:text-[var(--foreground)] font-semibold text-center transition-colors rounded-xl"
+                href="/Pramod_Joshi_General_Resume.pdf"
+                download="Pramod_Joshi_General_Resume.pdf"
+                className="cta-button px-6 py-3 border border-[var(--background)]/30 hover:bg-[var(--background)] hover:text-[var(--foreground)] font-semibold text-center transition-colors rounded-xl"
               >
                 Download CV
               </a>
@@ -315,7 +383,7 @@ export default function Home() {
 
         {/* FOOTER */}
         <footer className="text-center text-foreground/50 text-sm mt-6 reveal" style={{ animationDelay: "820ms" }}>
-          <p>© {new Date().getFullYear()} Pramod Joshi. Built with Next.js and Tailwind CSS.</p>
+          <p>© {currentYear} Pramod Joshi. Built with Next.js and Tailwind CSS.</p>
         </footer>
       </div>
     </main>

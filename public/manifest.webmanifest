@@ -1,0 +1,16 @@
+{
+  "name": "Pramod Joshi | Professional Portfolio",
+  "short_name": "Pramod Joshi",
+  "description": "Customer experience, IT support, and web development portfolio for Pramod Joshi in Bharatpur, Nepal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

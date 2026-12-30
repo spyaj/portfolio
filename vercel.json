@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/resume.pdf",
-      "destination": "https://www.pramodjoshi.com.np/",
+      "destination": "/Pramod_Joshi_General_Resume.pdf",
       "permanent": true
     },
     {
       "source": "/pramod_joshi_resume_updated.pdf",
-      "destination": "https://www.pramodjoshi.com.np/",
+      "destination": "/Pramod_Joshi_General_Resume.pdf",
       "permanent": true
     }
   ]

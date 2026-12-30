@@ -1,0 +1,38 @@
+# Pramod Joshi
+
+> Professional portfolio for Pramod Joshi, a customer-focused technology professional in Bharatpur, Nepal.
+
+## Profile
+
+Pramod Joshi has experience in customer support, customer and partner communication, service issue resolution, escalation coordination, team mentoring, IT troubleshooting, web support, and freelance web development. He completed a Bachelor's in Computer Engineering at United Technical College, Bharatpur (2020–2025); final academic results were awaited when his resume was prepared.
+
+## Skills
+
+- Customer experience, inquiry handling, issue resolution, follow-up, and escalation
+- Team coordination, mentoring, and new-hire training
+- Hardware/software troubleshooting, user support, and operating-system setup
+- Python, Django, JavaScript, React, HTML, CSS, Git, and GitHub
+- Fedora Linux, Windows, command line, TCP/IP, DNS, DHCP, Wi-Fi, and LAN fundamentals
+- Working knowledge of C and C++
+
+## Selected projects
+
+- UNO: https://uno-five-xi.vercel.app/
+- GABE Waste Pickup: https://gabe-waste-pickup.vercel.app/
+- CampMate: https://campmate.vercel.app/
+- Aurora Technology Acquisition Corp: https://www.auroraspac.com/
+- Portfolio: https://www.pramodjoshi.com.np/
+
+## Certifications
+
+- Google IT Support Professional Certificate
+- Backend Development with Python & Django, Simnyx (2.5-month course, 2026)
+- Foundations of User Experience (UX) Design, Google / Coursera
+
+## Contact and canonical resources
+
+- Website: https://www.pramodjoshi.com.np/
+- Resume: https://www.pramodjoshi.com.np/Pramod_Joshi_General_Resume.pdf
+- GitHub: https://github.com/spyaj
+- Email: jaashish151@gmail.com
+- Sitemap: https://www.pramodjoshi.com.np/sitemap.xml
