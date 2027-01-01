@@ -1,8 +1,7 @@
 import Image from "next/image";
+import CurrentYear from "./components/current-year";
 
 export default function Home() {
-  const currentYear = new Date().getFullYear();
-
   const navItems = [
     { label: "About", href: "#about" },
     { label: "Experience", href: "#experience" },
@@ -211,7 +210,7 @@ export default function Home() {
         {/* HERO SECTION */}
         <section id="top" className="flex flex-col md:flex-row items-center gap-10 lg:gap-20 reveal">
           <div className="flex-1 space-y-7 order-2 md:order-1 text-center md:text-left">
-            <p className="tracking-[0.2em] uppercase text-xs font-semibold text-foreground/60">Portfolio {currentYear}</p>
+            <p className="tracking-[0.2em] uppercase text-xs font-semibold text-foreground/60">Portfolio <CurrentYear /></p>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-foreground leading-[1.05] font-mono">
               Hi, I&apos;m <br className="hidden md:block" />
               Pramod Joshi.
@@ -383,7 +382,7 @@ export default function Home() {
 
         {/* FOOTER */}
         <footer className="text-center text-foreground/50 text-sm mt-6 reveal" style={{ animationDelay: "820ms" }}>
-          <p>© {currentYear} Pramod Joshi. Built with Next.js and Tailwind CSS.</p>
+          <p>© <CurrentYear /> Pramod Joshi. Built with Next.js and Tailwind CSS.</p>
         </footer>
       </div>
     </main>
